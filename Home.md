@@ -8,6 +8,13 @@
 * Dying animation
 * Help with the spawning in and restarting of the Point Object.
 ### Contributions By William Vanderboom
+* Change canvas size
+* Player movement
+* Scoring mechanism
+* Sound effects
+* Sortable high scoreboard
+* Worked on start screen
+* Minor refactoring
 
 <img width="495" height="522" alt="Screenshot 2025-11-05 001016" src="https://github.com/user-attachments/assets/e60548db-9df1-40d4-90c8-768cd3b0e37a" />
 
